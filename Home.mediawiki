@@ -1,1 +1,3 @@
 Welcome to the test_wiki wiki!
+
+[[(Linux)CommandMemo2]]
