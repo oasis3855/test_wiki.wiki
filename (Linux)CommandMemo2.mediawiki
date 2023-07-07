@@ -13,3 +13,7 @@ id_rsaは秘密鍵ファイル。 -C オプションで通信を圧縮処理す�
 ;sshでリモートコンピュータに接続しtcpdumを起動、ローカルのWiresharkで表示
  ssh -x root@example.com tcpdump -i eth0 -s 0 -U -w - | wireshark -k -i -
 
+=== 外部リンク ===
+
+*[https://linuxjm.osdn.jp/html/tcpdump/man1/tcpdump.1.html Manpage (tcpdump)]
+*[https://www.tcpdump.org/manpages/tcpdump.1.html TCPDUMP(1) MAN PAGE]
