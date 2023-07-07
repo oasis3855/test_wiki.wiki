@@ -1,0 +1,13 @@
+Wikiページのテスト
+
+=== ssh接続 ===
+;公開鍵認証で接続
+ ssh -C -i /path/to/id_rsa user@example.com
+id_rsaは秘密鍵ファイル。 -C オプションで通信を圧縮処理する
+
+=== tcpdump ===
+;指定したインターフェースをダンプする
+ tcpdump -i eth1
+;sshでリモートコンピュータに接続しtcpdumを起動、ローカルのWiresharkで表示
+ ssh -x root@example.com tcpdump -i eth0 -s 0 -U -w - | wireshark -k -i -
+
