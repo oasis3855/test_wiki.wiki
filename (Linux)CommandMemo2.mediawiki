@@ -1,5 +1,7 @@
 Wikiページのテスト
 
+[[Home|Homeに戻る]]
+
 === ssh接続 ===
 ;公開鍵認証で接続
  ssh -C -i /path/to/id_rsa user@example.com
