@@ -1,8 +1,0 @@
-----
-![footer_title](https://github.com/oasis3855/test_wiki/assets/11648452/24cb2912-a287-4ceb-85c3-a50df279c576)
-
-![](https://github.com/oasis3855/test_wiki/wiki/pics/footer_title.jpg)
-[[File:https://github.com/oasis3855/test_wiki/wiki/pics/footer_title.jpg]]
-[[File:footer_title.jpg]]
-[File:https://github.com/oasis3855/test_wiki/wiki/pics/footer_title.jpg]
-[https://oasis3855.github.io/webpage/ Homeに戻る]
