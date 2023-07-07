@@ -1,0 +1,6 @@
+----
+![](https://github.com/oasis3855/test_wiki/wiki/pics/footer_title.jpg)
+[[File:https://github.com/oasis3855/test_wiki/wiki/pics/footer_title.jpg]]
+[[File:footer_title.jpg]]
+[File:https://github.com/oasis3855/test_wiki/wiki/pics/footer_title.jpg]
+[https://oasis3855.github.io/webpage/ Homeに戻る]
