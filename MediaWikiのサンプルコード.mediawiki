@@ -1,0 +1,58 @@
+MediaWikiのサンプルコード
+
+== wikiトピックス間のリンク ==
+
+<source lang="wikitext">
+ * [[(Linux)CommandMemo2]]
+ * [[(Linux)CommandMemo2|Linuxコマンドメモ 2]]
+</source>
+
+* [[(Linux)CommandMemo2]]
+* [[(Linux)CommandMemo2|Linuxコマンドメモ 2]]
+
+== 外部リンク ==
+
+<source lang="wikitext">
+[https://www.google.com]
+[https://www.google.com Google 検索]
+</source>
+
+* [https://www.google.com]
+* [https://www.google.com Google 検索]
+
+
+== 画像 ==
+
+MediaWikiでは<code>[[FIle:image_filename.jpg]]</code>が標準構文だが、GitHubでは<code>File:</code>や<code>Image:</code>という接頭語は漬けずに記述する
+
+<source lang="wikitext">
+[[pics/test.jpg]]
+</source>
+
+[[pics/test.jpg]]
+
+なお、Markdownでは次のように記載する
+
+<source lang="markdown">
+![](pics/test.jpg)
+</source>
+
+== 文字装飾 ==
+
+<source lang="markdown">
+今から20年後、あなたはやったことよりもやらなかったことを悔やむことになるだろう。
+
+'''そうなる前に、安穏とした港から船を出せ。'''
+
+''自分自身の帆で貿易風を受け止めよ。''
+
+<u>真に求めるものを探求し</u>、<del>叶うことを願い</del>、見出すのだ
+</source>
+
+今から20年後、あなたはやったことよりもやらなかったことを悔やむことになるだろう。
+
+'''そうなる前に、安穏とした港から船を出せ。'''
+
+''自分自身の帆で貿易風を受け止めよ。''
+
+<u>真に求めるものを探求し</u>、<del>叶うことを願い</del>、見出すのだ
