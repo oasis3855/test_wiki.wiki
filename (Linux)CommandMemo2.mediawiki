@@ -13,7 +13,73 @@ id_rsaは秘密鍵ファイル。 -C オプションで通信を圧縮処理す�
 ;sshでリモートコンピュータに接続しtcpdumを起動、ローカルのWiresharkで表示
  ssh -x root@example.com tcpdump -i eth0 -s 0 -U -w - | wireshark -k -i -
 
+複数のパターンで検索する場合は次のようにする
+
+ find ~/www/* \( -name "*.html" -or -name "*.shtml" \) -print > sitemap.txt
+
+
 === 外部リンク ===
 
 *[https://linuxjm.osdn.jp/html/tcpdump/man1/tcpdump.1.html Manpage (tcpdump)]
 *[https://www.tcpdump.org/manpages/tcpdump.1.html TCPDUMP(1) MAN PAGE]
+
+=== ソースコード ===
+
+XML
+
+<source lang="xml">
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+   <url>
+      <loc>http://oasis.halfmoon.jp/mw/index.php?title=%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8</loc>
+      <lastmod>2009-02-20</lastmod>
+      <changefreq>monthly</changefreq>
+      <priority>0.5</priority>
+   </url>
+   <url>
+      <loc>http://oasis.halfmoon.jp/mw/index.php?title=(MediaWiki)_previouspage_restrict%E6%8B%A1%E5%BC%B5%E6%A9%9F%E8%83%BD</loc>
+   </url>
+</urlset> 
+</source>
+
+Perl
+
+<source lang="perl">
+#!/usr/bin/perl
+use strict;
+
+my $hFile;
+
+if(!open($hFile, $strInFileName))
+{    # ファイルが開けない場合
+    print "src file (sitemap.txt) open error\n";
+    exit;
+}
+@aryData = <$hFile>;
+close($hFile);
+</source>
+
+特殊文字はどこまで…
+
+<pre>
+! 
+" 
+# 
+$ 
+% 
+& 
+' 
+( 
+) 
+* 
++ 
+, 
+/ 
+: 
+; 
+= 
+? 
+@ 
+[ 
+]
+</pre>
