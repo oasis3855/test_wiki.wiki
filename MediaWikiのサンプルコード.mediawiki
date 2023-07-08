@@ -23,7 +23,7 @@ MediaWikiのサンプルコード
 
 == 画像 ==
 
-MediaWikiでは<code>[[FIle:image_filename.jpg]]</code>が標準構文だが、GitHubでは<code>File:</code>や<code>Image:</code>という接頭語は漬けずに記述する
+MediaWikiでは<code>[[FIle:image_filename.jpg]]</code>が標準構文だが、GitHubでは'''<code>File:</code>や<code>Image:</code>という接頭語は付けずに'''記述する
 
 <source lang="wikitext">
 [[pics/test.jpg]]
@@ -37,12 +37,28 @@ MediaWikiでは<code>[[FIle:image_filename.jpg]]</code>が標準構文だが、G
 ![](pics/test.jpg)
 </source>
 
+=== 画像ファイルのアップロード ===
+
+wikiのリポジトリをクローンする。wikiのトップページにhttps形式のアドレスが記載されている
+
+ https://github.com/USERNAME/REPONAME.wiki.git
+
+これを、ssh形式に書き換えてクローンする （ssh公開鍵認証方式の場合）
+
+ git clone git@github.com:USERNAME/REPONAME.wiki.git
+
+画像ファイルをコミットし、プッシュする
+
+ git add --all
+ git commit -m "画像を追加した"
+ git push
+
 == 文字装飾 ==
 
 <source lang="markdown">
 今から20年後、あなたはやったことよりもやらなかったことを悔やむことになるだろう。
 
-'''そうなる前に、安穏とした港から船を出せ。'''
+&#39&apos;'''そうなる前に、安穏とした港から船を出せ。'''
 
 ''自分自身の帆で貿易風を受け止めよ。''
 
@@ -56,3 +72,34 @@ MediaWikiでは<code>[[FIle:image_filename.jpg]]</code>が標準構文だが、G
 ''自分自身の帆で貿易風を受け止めよ。''
 
 <u>真に求めるものを探求し</u>、<del>叶うことを願い</del>、見出すのだ
+
+== 特殊文字のエスケープ ==
+
+{|
+!文字!!エスケープ記述||備考
+|-
+|&gt;||&amp;gt;||
+|-
+|&lt;||&amp;lt;||
+|-
+|&amp;||&amp;amp;||
+|-
+|&apos;||&amp;apos;||
+|-
+|&#91||&amp;#91||
+|-
+|&#93||&amp;#93||
+|-
+|&ldquo; ... &rdquo;||&amp;ldquo; ... &amp;rdquo;||[https://ja.wikipedia.org/wiki/%E5%BC%95%E7%94%A8%E7%AC%A6 Wikipedia 引用符]
+|}
+
+== 箇条書き ==
+
+* トップレベル
+** 第2レベル
+*** 第3レベル
+
+* トップレベル
+:* 第2レベル
+::* 第3レベル
+
